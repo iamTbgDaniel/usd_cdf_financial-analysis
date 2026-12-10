@@ -1,0 +1,42 @@
+
+# Environnements Python
+.venv/
+venv/
+env/
+
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers temporaires
+*.log
+*.tmp
+
+# Données brutes non destinées à la publication
+data/raw/
+
+# Documentation et contexte personnels
+07_DOCUMENTATION/
+**/07_DOCUMENTATION/
+
+# Fichiers de contexte et notes internes
+*contexte*
+*continuite*
+*notes_personnelles*
+
+# Fichiers de configuration et secrets
+.env
+.env.*
+!.env.example
+
+# Fichiers Excel temporaires
+~$*.xlsx
+~$*.xls
