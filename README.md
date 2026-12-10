@@ -209,17 +209,19 @@ Parmi les visualisations disponibles :
 
 Les graphiques complémentaires sont disponibles dans le dossier `reports/`.
 
+
 ## 7. Outils et technologies
 
-| Outil / Technologie | Utilisation |---------------------|-----------------------------------------------
-| Python              | Analyse et traitement des données            |
-| Pandas              | Manipulation et préparation des données      |
-| NumPy               | Calculs numériques et statistiques           |
-| Matplotlib          | Visualisation des résultats                  |
-| Jupyter Notebook    | Exploration et documentation des analyses    |
-| VS Code             | Environnement de développement               |
-| Git & GitHub        | Gestion de versions et publication du projet |
-| uv                  | Gestion de l'environnement Python            |
+| Outil / Technologie | Utilisation |
+|---|---|
+| Python | Analyse et traitement des données |
+| Pandas | Manipulation et préparation des données |
+| NumPy | Calculs numériques et statistiques |
+| Matplotlib | Visualisation des résultats |
+| Jupyter Notebook | Exploration et documentation des analyses |
+| VS Code | Environnement de développement |
+| Git & GitHub | Gestion de versions et publication du projet |
+| uv | Gestion de l'environnement Python |
 
 ## 8. Utilisation de l'intelligence artificielle
 
@@ -250,15 +252,13 @@ Cette analyse comporte plusieurs limites à prendre en compte :
 
 Par conséquent, les résultats décrivent le comportement statistique du taux observé. Ils ne permettent pas, à eux seuls, d'établir les causes économiques des fluctuations.
 
+
 ## 10. Structure du projet
 
 ```text
 01_USD_CDF_ANALYSIS/
 │
 ├── data/
-│   ├── raw/
-│   │   └── cours-de-change.csv
-│   │
 │   └── processed/
 │       └── usd_cdf_cleaned.csv
 │
@@ -271,36 +271,46 @@ Par conséquent, les résultats décrivent le comportement statistique du taux o
 │   └── robustness_check.py
 │
 ├── reports/
+│   ├── usd_cdf_annual_volatility.png
+│   ├── usd_cdf_monthly_amplitude.png
 │   ├── usd_cdf_monthly_evolution.png
 │   ├── usd_cdf_monthly_variations.png
-│   ├── usd_cdf_monthly_amplitude.png
-│   ├── usd_cdf_volatility_robustness.png
-│   └── usd_cdf_volatility_robustness.csv
+│   ├── usd_cdf_monthly_volatility.png
+│   ├── usd_cdf_moving_averages.png
+│   ├── usd_cdf_rolling_volatility.png
+│   ├── usd_cdf_volatility_robustness.csv
+│   └── usd_cdf_volatility_robustness.png
 │
+├── .gitignore
 └── README.md
 ```
 
+**Note :** le fichier source original (`data/raw/cours-de-change.csv`) est conservé localement et volontairement exclu du dépôt public.
+
+
 ## 11. Reproduire l'analyse
 
-Pour reproduire les analyses, disposer de Python et installer les dépendances nécessaires :
+Les commandes suivantes doivent être exécutées depuis le dossier `01_USD_CDF_ANALYSIS/`, avec l'environnement Python du projet activé.
+
+### Installation des dépendances
 
 ```bash
 uv pip install pandas numpy matplotlib ipykernel
 ```
 
-Exécuter ensuite les notebooks dans l'ordre :
+### Exécution des notebooks
+
+Exécuter les notebooks dans l'ordre :
 
 1. `01_data_profiling.ipynb`
 2. `02_data_cleaning.ipynb`
 3. `03_data_analysis.ipynb`
 
-Pour reproduire le contrôle complémentaire de robustesse :
+### Exécution du contrôle de robustesse
 
 ```bash
 python src/robustness_check.py
 ```
-
-Les commandes sont à exécuter depuis le dossier `01_USD_CDF_ANALYSIS/`, dans l'environnement Python du projet.
 
 ## 12. Conclusion
 
