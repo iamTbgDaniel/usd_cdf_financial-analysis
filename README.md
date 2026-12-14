@@ -322,7 +322,7 @@ Ce travail constitue une première application de l'analyse de données financi�
 
 ---
 
-**Auteur :** Daniel TSHIANGU BUKASA
+**Auteur :** Daniel TSHIBANGU BUKASA
 
 **Domaine :** Data Analytics | Financial Data Analysis
 
